@@ -108,7 +108,7 @@ function App() {
       <aside className="sidebar">
         <div className="brand-lockup">
           <div className="brand-mark" aria-hidden="true">J</div>
-          <span>Joshua Notes</span>
+          <span>Sotto</span>
         </div>
 
         <div className="workspace-label">YOUR SPACE</div>
@@ -197,7 +197,7 @@ function App() {
               </div>
               <div className="detail-date"><Clock3 size={14} />{formatFullDate(selectedNote.created_at)}<span className="date-divider" />{Math.max(1, Math.round(selectedNote.duration))} sec</div>
               <div className="transcript-text">{selectedNote.text}</div>
-              <div className="detail-footer"><span><Sparkles size={14} /> Captured with Joshua Notes</span><span>Stored privately on this Mac</span></div>
+              <div className="detail-footer"><span><Sparkles size={14} /> Captured with Sotto</span><span>Stored privately on this Mac</span></div>
             </motion.article>
           ) : (
             <motion.div className="detail-empty" key="empty" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>

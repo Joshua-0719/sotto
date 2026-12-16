@@ -20,8 +20,8 @@ fi
 npm ci --prefix frontend
 npm run build --prefix frontend
 swift scripts/create_app_icon.swift assets
-iconutil -c icns assets/JoshuaNotes.iconset -o assets/JoshuaNotes.icns
+iconutil -c icns assets/Sotto.iconset -o assets/Sotto.icns
 "$python_bin" -m pip install -r requirements-packaging.txt
-"$python_bin" -m PyInstaller --noconfirm --clean --distpath dist --workpath build/pyinstaller WhisperFlow.spec
+"$python_bin" -m PyInstaller --noconfirm --clean --distpath dist --workpath build/pyinstaller sotto.spec
 
-printf '\nBuilt app: %s\n' "$project_root/dist/Joshua Notes.app"
+printf '\nBuilt app: %s\n' "$project_root/dist/Sotto.app"
