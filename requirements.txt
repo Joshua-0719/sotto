@@ -1,0 +1,10 @@
+PySide6
+mlx-whisper
+silero-vad
+torch
+numpy
+sounddevice
+pynput
+pyperclip
+SQLAlchemy
+certifi

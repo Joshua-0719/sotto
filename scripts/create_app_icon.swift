@@ -2,7 +2,7 @@ import AppKit
 import Foundation
 
 let outputDirectory = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
-let iconsetDirectory = outputDirectory.appendingPathComponent("JoshuaNotes.iconset", isDirectory: true)
+let iconsetDirectory = outputDirectory.appendingPathComponent("Sotto.iconset", isDirectory: true)
 let fileManager = FileManager.default
 try fileManager.createDirectory(at: iconsetDirectory, withIntermediateDirectories: true)
 
